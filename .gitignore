@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Generated artifacts
+assets/out/
+node_modules/
+dist/
+build/
+*.log
+
+# Local scratch
+scratch/
+tmp/

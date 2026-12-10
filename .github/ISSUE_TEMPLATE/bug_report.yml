@@ -1,0 +1,43 @@
+name: Text or structure correction
+description: Report a label that does not match the PDF, or a structural mistake.
+title: "[Correction]: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please give the exact printed wording and where it appears. Precision helps.
+  - type: dropdown
+    id: region
+    attributes:
+      label: Where in the document?
+      options:
+        - Page 1 - apex
+        - Page 1 - Tier 5 angelic
+        - Page 1 - Tier 4 extraterrestrial
+        - Page 1 - Tier 3 priesthoods
+        - Page 1 - Tier 2 secret societies
+        - Page 1 - Tier 1 / Matrix
+        - Page 1 - left Gnostic tree
+        - Page 1 - right War in Heaven
+        - Page 2 - essay
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: printed
+    attributes:
+      label: Exact printed text
+      placeholder: "Copy the wording exactly as it appears in the PDF"
+    validations:
+      required: true
+  - type: input
+    id: guide
+    attributes:
+      label: What this guide currently says
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Additional note

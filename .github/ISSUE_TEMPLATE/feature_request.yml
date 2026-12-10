@@ -1,0 +1,30 @@
+name: Add explanation or diagram
+description: Suggest a new explanation, glossary term, or Mermaid diagram.
+title: "[Addition]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of addition
+      options:
+        - New glossary term
+        - New Mermaid diagram
+        - Expanded plain-language explanation
+        - Outside-context section
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: What should be added, and why?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: This addition is clearly marked if it is not literally in the PDF
+          required: false
