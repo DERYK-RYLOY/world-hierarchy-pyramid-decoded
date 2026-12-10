@@ -2,6 +2,9 @@
 
 A complete, plain-language field guide to the PDF `World Hierarchy Letter 3.15.23.pdf`.
 
+> **Support this work** — this guide stays free. Small contributions fund deeper
+> research and more releases. **MTN Uganda MoMo:** `256780344722` · [Full guide](SUPPORT.md)
+
 ## What this repository is
 
 This repository does one job: it explains **exactly what is inside** a two-page PDF called *World Hierarchy Pyramid*, how that document is built, what each part says, and how to read it without getting lost.
