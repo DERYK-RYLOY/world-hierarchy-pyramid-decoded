@@ -9,6 +9,31 @@ A complete, plain-language field guide to the PDF `World Hierarchy Letter 3.15.2
 
 </div>
 
+## 📥 Download the document
+
+<div align="center">
+
+[![Download the full 8K PDF](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_DOWNLOAD-FULL_8K_PDF_%C2%B7_146_MB-2A9D8F?style=for-the-badge)](https://github.com/DERYK-RYLOY/world-hierarchy-pyramid-decoded/releases/latest/download/World-Hierarchy-Pyramid-8K.pdf)
+[![Download the quick 8K PDF](https://img.shields.io/badge/%E2%9A%A1_DOWNLOAD-QUICK_8K_PDF_%C2%B7_15_MB-457B9D?style=for-the-badge)](downloads/World-Hierarchy-Pyramid-8K-Web.pdf)
+
+<br/>
+
+<a href="https://github.com/DERYK-RYLOY/world-hierarchy-pyramid-decoded/releases/latest/download/World-Hierarchy-Pyramid-8K.pdf">
+  <img src="preview/page-1.jpg" width="47%" alt="Page 1 preview — the pyramid poster"/>
+</a>
+&nbsp;
+<a href="https://github.com/DERYK-RYLOY/world-hierarchy-pyramid-decoded/releases/latest/download/World-Hierarchy-Pyramid-8K.pdf">
+  <img src="preview/page-2.jpg" width="47%" alt="Page 2 preview — Learn to Read the Map"/>
+</a>
+
+**One click. Both pages. Print-grade.**
+*Full file: 7680 × 9874 px per page, 146 MB, lossless pages, hosted on Releases.*
+*Quick file: same 8K pages, 15 MB, JPEG-compressed — fast on any connection.*
+
+</div>
+
+---
+
 ## What this repository is
 
 This repository does one job: it explains **exactly what is inside** a two-page PDF called *World Hierarchy Pyramid*, how that document is built, what each part says, and how to read it without getting lost.
