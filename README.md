@@ -2,8 +2,12 @@
 
 A complete, plain-language field guide to the PDF `World Hierarchy Letter 3.15.23.pdf`.
 
-> **Support this work** — this guide stays free. Small contributions fund deeper
-> research and more releases. **MTN Uganda MoMo:** `256780344722` · [Full guide](SUPPORT.md)
+<div align="center">
+
+[![Support this work — MTN MoMo 256780344722](https://img.shields.io/badge/%F0%9F%92%9B_Support_this_work-MTN_MoMo_256780344722-FFCC00?style=for-the-badge&labelColor=1a1a1a)](SUPPORT.md)
+[![Star this repository](https://img.shields.io/badge/%E2%AD%90_Star-this_repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DERYK-RYLOY/world-hierarchy-pyramid-decoded/stargazers)
+
+</div>
 
 ## What this repository is
 
